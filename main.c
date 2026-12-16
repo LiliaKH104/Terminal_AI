@@ -12,7 +12,7 @@ int main() {
 
     char question[1024];
 
-    char *api_key = getenv("MISTRAL_API_KEY");
+    char *api_key = getenv("GROQ_API_KEY");
 
     if (api_key == NULL) {
         printf("Error: API key not found!\n");
